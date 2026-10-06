@@ -1,0 +1,1 @@
+in this game you are a adult pulled into the tv realm. here there is nothing but blood, TVs and endless hallways. your objective: find the keys, hide from the locust and escape your only light is the dim light of the TVs and your flashlight. good luck, you will need it
